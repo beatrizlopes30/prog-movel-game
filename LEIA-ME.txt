@@ -1,0 +1,7 @@
+Heroi contra o Rei Slime - Jogo 2D em Java (Swing) - Prova Final
+Executar (Java 11+): duplo clique em Jogo.jar ou em jogar.bat,
+ou no terminal, dentro desta pasta:  java Jogo.java
+Controles: setas movem, ESPACO atira, P pausa, botao "Iniciar jogo"/"Reiniciar" (ou ENTER) comeca a partida.
+Objetivo: derrote os slimes (ajudantes do vilao). A cada 5 abates o nivel sobe.
+No nivel 4 aparece o Rei Slime: acerte 30 tiros nele para vencer. Voce tem 3 vidas.
+Atalho para a apresentacao: C chama o Rei Slime na hora.
